@@ -1,5 +1,4 @@
 Name: Abdualrahman Badrieh
-ID: 322947227
 
 Markov Chain Tweet Generator
 What does this program do?
